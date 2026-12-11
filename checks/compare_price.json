@@ -1,0 +1,97 @@
+{
+ "n_compared": 65,
+ "mismatches": [],
+ "recompute": {
+  "2025-12": {
+   "mean_overlap_cheap": 0.6096774193548387,
+   "price_saving": 4.691032258064503,
+   "price_saving_pct": 7.95058045765232,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.6874793097279468
+  },
+  "2026-01": {
+   "mean_overlap_cheap": 0.5451612903225808,
+   "price_saving": 5.434161290322564,
+   "price_saving_pct": 6.532510153060788,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.6448957104194502
+  },
+  "2026-02": {
+   "mean_overlap_cheap": 0.4714285714285714,
+   "price_saving": 5.919964285714293,
+   "price_saving_pct": 8.618714724333103,
+   "price_saving_days": 28,
+   "mean_spearman_day": 0.7698090459462852
+  },
+  "2026-03": {
+   "mean_overlap_cheap": 0.3451612903225807,
+   "price_saving": 20.66381451612903,
+   "price_saving_pct": 24.798786111240418,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.6947565392338584
+  },
+  "2026-04": {
+   "mean_overlap_cheap": 0.24000000000000002,
+   "price_saving": 33.340199999999996,
+   "price_saving_pct": 42.451331084442074,
+   "price_saving_days": 30,
+   "mean_spearman_day": 0.6856691972516026
+  },
+  "2026-05": {
+   "mean_overlap_cheap": 0.20967741935483872,
+   "price_saving": 19.491903225806468,
+   "price_saving_pct": 19.243157481739285,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.7042037024268554
+  },
+  "2026-06": {
+   "mean_overlap_cheap": 0.15333333333333332,
+   "price_saving": 31.52446666666666,
+   "price_saving_pct": 34.15003520681748,
+   "price_saving_days": 30,
+   "mean_spearman_day": 0.6820187965853903
+  },
+  "2026-07": {
+   "mean_overlap_cheap": 0.10967741935483873,
+   "price_saving": 40.97896666666665,
+   "price_saving_pct": 37.11535697939673,
+   "price_saving_days": 30,
+   "mean_spearman_day": 0.6690158807152102
+  },
+  "2026-08": {
+   "mean_overlap_cheap": 0.14193548387096774,
+   "price_saving": 37.504354838709645,
+   "price_saving_pct": 28.92320406514762,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.6879036332798406
+  },
+  "2026-09": {
+   "mean_overlap_cheap": 0.20666666666666664,
+   "price_saving": 50.78936296296297,
+   "price_saving_pct": 40.60053772338896,
+   "price_saving_days": 30,
+   "mean_spearman_day": 0.728228694447274
+  },
+  "2026-10": {
+   "mean_overlap_cheap": 0.37096774193548393,
+   "price_saving": 22.15365591397851,
+   "price_saving_pct": 17.295202834939527,
+   "price_saving_days": 31,
+   "mean_spearman_day": 0.7254868112732006
+  },
+  "2026-11": {
+   "mean_overlap_cheap": 0.6,
+   "price_saving": 5.686633333333333,
+   "price_saving_pct": 3.3284005341860534,
+   "price_saving_days": 30,
+   "mean_spearman_day": 0.612401816113873
+  },
+  "year": {
+   "mean_overlap_cheap": 0.33287671232876714,
+   "price_saving": 23.196303495116,
+   "price_saving_pct": 22.599638595208692,
+   "price_saving_days": 364,
+   "mean_spearman_day": 0.6904936921035818
+  }
+ }
+}

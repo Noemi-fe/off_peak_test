@@ -1,0 +1,84 @@
+{
+ "all_match": true,
+ "seed": 20261210,
+ "samples": [
+  {
+   "start_utc": "2024-06-24T00:30Z",
+   "csv_actual": 105,
+   "live_actual": 105,
+   "csv_forecast": 110,
+   "live_forecast": 110,
+   "csv_price": 68.18,
+   "live_price": 68.18,
+   "csv_volume": 1160.25,
+   "live_volume": 1160.25,
+   "n_mid_rows_returned": 1,
+   "match": true
+  },
+  {
+   "start_utc": "2024-10-27T05:00Z",
+   "csv_actual": 89,
+   "live_actual": 89,
+   "csv_forecast": 90,
+   "live_forecast": 90,
+   "csv_price": 63.31,
+   "live_price": 63.31,
+   "csv_volume": 59.95,
+   "live_volume": 59.95,
+   "n_mid_rows_returned": 1,
+   "match": true
+  },
+  {
+   "start_utc": "2025-10-18T11:30Z",
+   "csv_actual": 140,
+   "live_actual": 140,
+   "csv_forecast": 134,
+   "live_forecast": 134,
+   "csv_price": 85.74,
+   "live_price": 85.74,
+   "csv_volume": 1627.35,
+   "live_volume": 1627.35,
+   "n_mid_rows_returned": 1,
+   "match": true
+  },
+  {
+   "start_utc": "2025-05-19T08:00Z",
+   "csv_actual": 139,
+   "live_actual": 139,
+   "csv_forecast": 151,
+   "live_forecast": 151,
+   "csv_price": 95.77,
+   "live_price": 95.77,
+   "csv_volume": 2790.3,
+   "live_volume": 2790.3,
+   "n_mid_rows_returned": 1,
+   "match": true
+  },
+  {
+   "start_utc": "2026-03-11T12:00Z",
+   "csv_actual": 37,
+   "live_actual": 37,
+   "csv_forecast": 35,
+   "live_forecast": 35,
+   "csv_price": 14.97,
+   "live_price": 14.97,
+   "csv_volume": 4868.9,
+   "live_volume": 4868.9,
+   "n_mid_rows_returned": 1,
+   "match": true
+  },
+  {
+   "start_utc": "2026-09-11T11:00Z",
+   "csv_actual": 104,
+   "live_actual": 104,
+   "csv_forecast": 94,
+   "live_forecast": 94,
+   "csv_price": 162.62,
+   "live_price": 162.62,
+   "csv_volume": 3645.0,
+   "live_volume": 3645.0,
+   "n_mid_rows_returned": 1,
+   "match": true
+  }
+ ]
+}
